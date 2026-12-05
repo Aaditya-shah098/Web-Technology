@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Web Form</title>
+</head>
+<body>
+
+<form action="#" method="post">
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><label for="user-name">Name</label></td>
+                <td><input type="text" id="user-name" name="user-name"></td>
+            </tr>
+            
+            <tr>
+                <td>Sex</td>
+                <td>
+                    <input type="radio" id="male" name="sex" value="male" checked>
+                    <label for="male">Male</label><br>
+                    <input type="radio" id="female" name="sex" value="female" >
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td><label for="eye-color">Eye color</label></td>
+                <td>
+                    <select id="eye-color" name="eye-color">
+                        <option value="green" selected>green</option>
+                        <option value="blue">blue</option>
+                        <option value="brown">brown</option>
+                        <option value="hazel">hazel</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>Check all that apply</td>
+                <td>
+                    <input type="checkbox" id="over-6ft" name="features" value="over-6ft">
+                    <label for="over-6ft">Over 6 feet tall</label><br>
+                    <input type="checkbox" id="over-200lbs" name="features" value="over-200lbs">
+                    <label for="over-200lbs">Over 200 pounds</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td colspan="2">
+                    <label for="athletic-ability">Describe your athletic ability:</label>
+                    <br>
+                    <textarea id="athletic-ability" name="athletic-ability" rows="6" cols="40"></textarea>
+                </td>
+            </tr>
+            
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Enter my information">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</form>
+
+</body>
+</html>

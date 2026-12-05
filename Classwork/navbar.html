@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            
+        }
+        nav{
+            background-color: violet;
+            padding: 20px 20px 20px 0px;
+
+        }
+        nav a{
+            color: aqua;
+            text-decoration: none;
+            padding:20px;
+        }
+        input{
+            float: right;
+        }
+        nav a:hover{
+          color: red;
+        }
+        
+        .main{
+            display: inline-block;
+            position: relative;
+        }
+        .menu{
+            background-color: white;
+            list-style: none;
+            position: absolute;
+            padding: 0px;
+            margin: 0px;
+             display: none;
+            color: black;
+
+
+        }
+        .menu li{
+            width: 120px;
+            text-align: center;
+            padding: 5px;
+            border: 1px solid #f1f1f1;
+        }
+        .menu li:hover{
+        background-color: greenyellow;
+        }
+        .main:hover .menu{
+            display: block;
+        }
+      .img{
+        background-image: url("1.jpg");
+        background-size: cover;
+         width:50px;
+        height:50px;
+        border-radius: 50%;
+      }
+     
+    </style>
+</head>
+<body>
+   
+    <nav>
+        <a href="img" class="img"></a>
+        <a href="">Home</a>
+        <a href="">Gallery</a>
+         <a href="">News</a>
+        
+         <div class="main">
+             <a href="">Contact</a>
+             <ul class="menu">
+                <li>list1</li>
+                <li>list2</li>
+                <li>list3</li>
+                <li>list4</li>
+             </ul>
+         </div>
+        <input type="search" placeholder="Search...">
+        
+    </nav>
+</body>
+</html>
